@@ -207,6 +207,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .kind { display: flex; gap: 6px; font-size: .75rem; font-weight: 700; }
 .kind span { padding: 1px 8px; border: 2px solid var(--line); }
 .kind .k-solo { color: #fff; background: var(--ink); }
+/* 担当範囲: やったところだけ作品の色で点ける */
+.scope { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: .72rem; font-weight: 700; }
+.scope-label { margin-right: 4px; color: var(--muted, #777); font-weight: 700; }
+.scope .on, .scope .off { padding: 1px 8px; border: 2px solid var(--line); }
+.scope .on { color: #fff; background: var(--c); border-color: var(--ink); text-shadow: 0 1px 0 rgba(0,0,0,.35); }
+.scope .off { color: #b5b5b5; border-color: #ddd; border-style: dashed; background: transparent; }
 .game-title { font-family: var(--display); font-weight: 400; font-size: 1.7rem; line-height: 1.2; letter-spacing: .03em; }
 .genre { margin-top: -6px; font-size: .95rem; font-weight: 500; }
 .facts { display: grid; grid-template-columns: 3em 1fr; gap: 2px 12px; font-size: .86rem; }
