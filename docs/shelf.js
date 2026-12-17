@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const ticks = document.getElementById('ticks');
     if (!reel || !ticks || cards.length === 0) return;
 
-    const games = cards.map(card => ({
+    const games = cards.filter(card => card.dataset.poster).map(card => ({
       id: card.id,
       title: card.dataset.title,
       genre: card.dataset.genre,

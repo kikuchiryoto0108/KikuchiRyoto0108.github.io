@@ -23,13 +23,13 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:url" content="https://kikuchiryoto0108.github.io/">
-  <meta property="og:image" content="https://kikuchiryoto0108.github.io/assets/images/action3d/title.png">
+  <meta property="og:image" content="https://kikuchiryoto0108.github.io/assets/images/action3d/kokushoku_title.jpg">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="菊池凌斗 ポートフォリオ | ゲームエンジニア志望 (Ryoto Kikuchi)">
   <meta name="twitter:description" content="菊池凌斗（Ryoto Kikuchi）のゲーム開発ポートフォリオ。">
-  <meta name="twitter:image" content="https://kikuchiryoto0108.github.io/assets/images/action3d/title.png">
+  <meta name="twitter:image" content="https://kikuchiryoto0108.github.io/assets/images/action3d/kokushoku_title.jpg">
 
   <!-- 構造化データ（Person / WebSite）: Googleに「菊池凌斗＝このサイトの人物」を伝える -->
   <script type="application/ld+json">
@@ -39,7 +39,7 @@
     "name": "菊池凌斗",
     "alternateName": "Ryoto Kikuchi",
     "url": "https://kikuchiryoto0108.github.io/",
-    "image": "https://kikuchiryoto0108.github.io/assets/images/action3d/title.png",
+    "image": "https://kikuchiryoto0108.github.io/assets/images/action3d/kokushoku_title.jpg",
     "jobTitle": "ゲームエンジニア志望",
     "description": "ゲーム開発を専門とするプログラマー。DirectX11のフレームワーク自作からUnityでのチーム開発・チームリードまで。",
     "alumniOf": {
@@ -119,9 +119,9 @@
     <!-- 実績サマリー -->
     <div class="stats">
       <a class="stat-tile" href="#works">
-        <span class="stat-number">10</span>
+        <span class="stat-number">11</span>
         <span class="stat-label">開発作品数</span>
-        <span class="stat-note">個人開発 3・チーム開発 7</span>
+        <span class="stat-note">個人開発 4・チーム開発 7</span>
         <span class="stat-go">作品を見る</span>
       </a>
       <a class="stat-tile" href="#act-gakureku">
@@ -167,7 +167,7 @@
           <div class="awards content-card">
             <h3 class="awards-title"><i class="fas fa-trophy"></i>受賞・資格</h3>
             <ol class="awards-list">
-              <li><time>2026.09</time><span>HAL3校合同 夏の3Dゲーム学内コンテスト 技術力賞<a href="#w-action3d" class="awards-link">Action3D</a></span></li>
+              <li><time>2026.09</time><span>HAL3校合同 夏の3Dゲーム学内コンテスト 技術力賞<a href="#w-action3d" class="awards-link">黒触</a></span></li>
               <li><time>2025.03</time><span>進級制作展(HAL EVENT WEEK) 銀賞<a href="#w-parallel" class="awards-link">PARALLEL WORLD</a></span></li>
               <li><time>2025.03</time><span>HAL3校合同 オリジナルTPS学内コンペ 技術力賞</span></li>
               <li><time>2025.03</time><span>HAL東京 1ヵ年皆勤賞</span></li>
@@ -194,10 +194,11 @@
           <div class="point">
             <span class="point-no">03</span>
             <h4 class="point-head">一人でもゲームを作り切る</h4>
-            <p>『Action3D』は企画からフレームワーク・プログラム、AIツールを使ったモデル・テクスチャ制作まで一人で担当。HAL3校合同の学内コンテストで技術力賞を受賞しました。</p>
-            <a href="#w-action3d" class="point-link">Action3Dを見る</a>
+            <p>『黒触』は企画からフレームワーク・プログラム、AIツールを使ったモデル・テクスチャ制作まで一人で担当。HAL3校合同の学内コンテストで技術力賞を受賞しました。</p>
+            <a href="#w-action3d" class="point-link">黒触を見る</a>
           </div>
         </div>
+
       </div>
     </section>
 
@@ -218,24 +219,109 @@
             </div>
           </details>
           <div class="filters" role="group" aria-label="作品の絞り込み">
-            <button class="filter is-on" data-f="all" aria-pressed="true">すべて<span>10</span></button>
-            <button class="filter" data-f="solo" aria-pressed="false">個人開発<span>3</span></button>
+            <button class="filter is-on" data-f="all" aria-pressed="true">すべて<span>11</span></button>
+            <button class="filter" data-f="solo" aria-pressed="false">個人開発<span>4</span></button>
             <button class="filter" data-f="team" aria-pressed="false">チーム開発<span>7</span></button>
             <button class="filter" data-f="leader" aria-pressed="false">リーダー<span>3</span></button>
           </div>
         </div>
         <div class="shelf">
-          <!-- Action3D -->
-          <article class="game wide" id="w-action3d" data-kind="solo" style="--c: #8b5cf6" data-title="Action3D" data-genre="3Dアクションゲーム" data-poster="assets/images/action3d/title.png" data-video="assets/images/action3d/Thumbnail.mp4">
+          <!-- NoAI -->
+          <article class="game wide" id="w-noai" data-kind="solo" style="--c: #64748b" data-title="NoAI" data-genre="DirectX11 学習プロジェクト">
+            <div class="media code-media" aria-hidden="true">
+              <pre><code><span class="c">// --- 裏の紙を取り出して、「描き先」として登録する ---</span>
+ComPtr&lt;ID3D11Texture2D&gt; backBuffer;
+hr = g_swapChain-&gt;GetBuffer(0, IID_PPV_ARGS(&amp;backBuffer));
+if (FAILED(hr)) return false;
+
+hr = g_device-&gt;CreateRenderTargetView(
+    backBuffer.Get(), nullptr, &amp;g_rtv);
+if (FAILED(hr)) return false;
+
+<span class="c">// 赤を 0.0 ~ 0.4 の間でゆっくり行き来させる</span>
+float red = (sinf(totalTime * 3.0f) + 1.0f) * 0.5f * 0.4f;</code></pre>
+              <span class="ribbon">継続中</span>
+            </div>
+            <div class="info">
+              <div class="kind"><span class="k-solo">個人開発</span></div>
+              <h3 class="game-title">NoAI</h3>
+              <p class="genre">AIを先生に、自分の手でDirectX11を書く学習プロジェクト</p>
+              <dl class="facts">
+                <dt>期間</dt><dd>2026/12 ~ 継続中</dd>
+                <dt>人数</dt><dd>個人</dd>
+                <dt>担当</dt><dd>プログラム全般</dd>
+              </dl>
+              <div class="scope" role="img" aria-label="担当範囲: プログラム"><span class="scope-label" aria-hidden="true">担当範囲</span><span class="off" aria-hidden="true">企画</span><span class="on" aria-hidden="true">プログラム</span><span class="off" aria-hidden="true">素材</span></div>
+              <div class="row">
+                <div class="tech"><span>DirectX</span><span>C++</span></div>
+                <span class="meter" role="img" aria-label="AI利用度: AIチャットを先生にして自分で実装" title="AI利用度: AIチャットを先生にして自分で実装">AI利用度 <span class="meter-cells" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span></span>
+              </div>
+              <div class="links">
+                <button class="btn detail-btn" data-target="detail-noai">詳細を見る</button>
+                <a href="https://github.com/kikuchiryoto0108/HumanPower" target="_blank" rel="noopener noreferrer" class="btn"><i class="fab fa-github"></i>GitHub</a>
+              </div>
+            </div>
+          </article>
+          <div class="modal-overlay" id="detail-noai" style="--c: #64748b">
+            <div class="modal-window">
+              <div class="modal-header">
+                <h4 class="modal-title">NoAI</h4>
+                <button class="modal-close" aria-label="閉じる">
+                  <i class="fas fa-times"></i>
+                </button>
+              </div>
+              <div class="modal-body">
+                <div class="detail-section">
+                  <h5 class="detail-title">
+                    <i class="fas fa-list"></i>
+                    作品データ
+                  </h5>
+                  <dl class="spec">
+                    <dt>期間</dt><dd>2026/12 ~ 継続中</dd>
+                    <dt>制作目的</dt><dd>AIに頼りきらず、自分の手で書ける力をつける</dd>
+                    <dt>開発環境</dt><dd>Visual Studio, DirectX11, C++</dd>
+                    <dt>内容</dt><dd>DirectX11を一から書く学習プロジェクト</dd>
+                    <dt>役割</dt><dd>プログラム全般</dd>
+                  </dl>
+                </div>
+
+                <div class="detail-section">
+                  <h5 class="detail-title">
+                    <i class="fas fa-info-circle"></i>
+                    概要
+                  </h5>
+                  <p class="detail-text">
+                    最近の作品はAIエージェントを使って作ることが増えました。速く作れる一方で、自分の手で書ける力は落としたくありません。<br>
+                    そこで、AIを「先生」にして、まずは自分で考えてコードを書き、どうしても分からない部分だけ答えを教わる形で、DirectX11を一から書いています。教わったコードも、意味を理解してから自分の手で打ち込むようにしています。
+                  </p>
+                </div>
+
+                <div class="detail-section">
+                  <h5 class="detail-title">
+                    <i class="fas fa-tasks"></i>
+                    進み具合
+                  </h5>
+                  <ol class="noai-steps">
+                    <li class="done">ウィンドウ作成とメッセージループ</li>
+                    <li class="done">DirectX11の初期化(デバイス・スワップチェーン・描画先)</li>
+                    <li class="done">時間計測(dt)とFPS表示</li>
+                    <li class="next">次: シェーダで三角形を描く</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- 黒触(旧 Action3D) -->
+          <article class="game wide" id="w-action3d" data-kind="solo" style="--c: #8b5cf6" data-title="黒触" data-genre="3Dアクションゲーム" data-poster="assets/images/action3d/kokushoku_title.jpg" data-video="assets/images/action3d/Thumbnail.mp4">
             <div class="media">
-              <img src="assets/images/action3d/title.png" alt="Action3D" loading="lazy">
-              <video data-src="assets/images/action3d/Thumbnail.mp4" muted loop playsinline preload="none" aria-label="Action3Dのプレイ映像"></video>
+              <img src="assets/images/action3d/kokushoku_title.jpg" alt="黒触" loading="lazy" style="object-position: 15% center">
+              <video data-src="assets/images/action3d/Thumbnail.mp4" muted loop playsinline preload="none" aria-label="黒触のプレイ映像"></video>
               <span class="tag-play" aria-hidden="true">▶ PLAY</span>
               <span class="ribbon">技術力賞受賞</span>
             </div>
             <div class="info">
               <div class="kind"><span class="k-solo">個人開発</span></div>
-              <h3 class="game-title">Action3D</h3>
+              <h3 class="game-title">黒触</h3>
               <p class="genre">3Dアクションゲーム</p>
               <dl class="facts">
                 <dt>期間</dt><dd>2026/6 ~ 開発中</dd>
@@ -249,7 +335,7 @@
               </div>
               <div class="links">
                 <button class="btn detail-btn" data-target="detail-action3d">詳細を見る</button>
-                <a href="https://youtu.be/8uCvAF9p07E" target="_blank" rel="noopener noreferrer" class="btn"><i class="fab fa-youtube"></i>動画</a>
+                <a href="assets/images/action3d/kokushoku.mp4" target="_blank" rel="noopener noreferrer" class="btn"><i class="fas fa-film"></i>動画</a>
                 <!-- 一時的に非公開(プログラム説明資料) <a href="assets/documents/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E8%AA%AC%E6%98%8E%E8%B3%87%E6%96%99%EF%BC%88Action3D%EF%BC%89.pdf" target="_blank" rel="noopener noreferrer" class="btn"><i class="fas fa-file-pdf"></i>プログラム説明資料</a> -->
               </div>
             </div>
@@ -257,7 +343,7 @@
           <div class="modal-overlay" id="detail-action3d" style="--c: #8b5cf6">
             <div class="modal-window">
               <div class="modal-header">
-                <h4 class="modal-title">Action3D</h4>
+                <h4 class="modal-title">黒触</h4>
                 <button class="modal-close" aria-label="閉じる">
                   <i class="fas fa-times"></i>
                 </button>
@@ -269,18 +355,12 @@
                     <!-- スライド1: 動画 -->
                     <div class="slider-slide active">
                       <div class="slide-video">
-                        <iframe
-                          src="https://www.youtube.com/embed/8uCvAF9p07E"
-                          title="Action3D動画"
-                          frameborder="0"
-                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                          allowfullscreen
-                        ></iframe>
+                        <video src="assets/images/action3d/kokushoku.mp4" poster="assets/images/action3d/kokushoku_poster.jpg" controls playsinline preload="none" aria-label="黒触のプレイ動画"></video>
                       </div>
                     </div>
                     <!-- スライド2: 画像 -->
                     <div class="slider-slide">
-                      <img src="assets/images/action3d/title.png" alt="Action3Dタイトル画像">
+                      <img src="assets/images/action3d/kokushoku_title.jpg" alt="黒触タイトル画像">
                     </div>
                   </div>
                   <button class="slider-btn slider-prev" aria-label="前へ">

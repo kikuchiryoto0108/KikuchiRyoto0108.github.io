@@ -244,6 +244,14 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .awards-list time { font-weight: 700; color: var(--ink-sub); font-variant-numeric: tabular-nums; }
 .awards-link { display: block; width: fit-content; font-weight: 700; text-underline-offset: 3px; }
 .awards-link::after, .point-link::after, .stat-go::after { content: ' →'; }
+/* NoAI: 画像の代わりにコードの抜粋を見せる */
+.code-media { display: flex; align-items: center; min-width: 0; background: #0f1117; }
+.code-media pre { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; margin: 0; padding: 22px 24px; width: 100%; overflow: hidden; font-family: Consolas, "Courier New", monospace; font-size: .78rem; line-height: 1.7; color: #d7dde8; white-space: pre; }
+.code-media pre .c { color: #7fbf7f; }
+.noai-steps { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; font-size: .8rem; font-weight: 700; }
+.noai-steps li { padding: 3px 10px; border: 2px solid var(--line); }
+.noai-steps li.done::before { content: "\2713  "; }
+.noai-steps li.next { color: #888; border-style: dashed; border-color: #bbb; }
 
 /* 見てほしいところ(根拠の作品・活動へ飛ぶ) */
 .points-title { margin: 40px 0 16px; font-size: 1.05rem; font-weight: 700; }
@@ -431,7 +439,7 @@ a.stat-tile:hover { background: #fff8d6; }
 ======================================== */
 @media (max-width: 860px) {
   .nav-list { gap: 14px; }
-  .shelf { grid-template-columns: 1fr; gap: 28px; }
+  .shelf { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .game.wide { flex-direction: column; }
   .game.wide .media { flex: none; min-height: 0; aspect-ratio: 16 / 9; border-right: 0; border-bottom: 2px solid var(--line); }
   .game.wide .info { border-left: 0; border-top: 6px solid var(--c); }
